@@ -1,1 +1,25 @@
-Welcome to the mlspeech wiki!
+*Test results 10 Nov*
+
+*Test Data*
+* vimal: a, e, i, o, u
+* srinath: a,i, o,u
+* melchi: a
+
+#Energy in each sample normalized
+#Waves files are cleaned
+
+*With Scaling*
+|_. Training data |_. Test data | _. Accuracy|
+|vimal srinath|melchi|Accuracy = 23.7136% (106/447) (classification)|
+|vimal melchi|srinath|Accuracy = 83.7954% (1753/2092) (classification)|
+|srinath melchi|vimal|Accuracy = 94.6889% (2496/2636) (classification)|
+|vimal|srinath|Accuracy = 83.7954% (1753/2092) (classification)|
+|srinath|vimal|Accuracy = 94.6889% (2496/2636) (classification)|
+
+*Without scaling*
+|_. Training data |_. Test data | _. Accuracy|
+|vimal srinath|melchi|Accuracy = 31.9911% (143/447) (classification)|
+|vimal melchi|srinath|Accuracy = 98.5182% (2061/2092) (classification)|
+|srinath melchi|vimal|Accuracy = 98.1791% (2588/2636) (classification)|
+|vimal|srinath|Accuracy = 98.5182% (2061/2092) (classification)|
+|srinath|vimal|Accuracy = 98.1791% (2588/2636) (classification)|
