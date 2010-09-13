@@ -5,8 +5,8 @@
 * srinath: a,i, o,u
 * melchi: a
 
-#Energy in each sample normalized
-#Waves files are cleaned
+# Energy in each sample normalized
+# Waves files are cleaned
 
 *With Scaling*
 
