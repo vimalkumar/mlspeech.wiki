@@ -1,5 +1,4 @@
-* "expertrec ":https://www.expertrec.com/
-. https://www.expertrec.com/[expertrec]
+https://www.expertrec.com/
 https://www.expertrec.com/api/
 https://www.expertrec.com/azure-search-alternative/
 https://www.expertrec.com/bing-custom-search-alternative/
