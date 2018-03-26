@@ -1,33 +1,41 @@
-https://www.expertrec.com/[expertrec home page]
-https://www.expertrec.com/api/
-https://www.expertrec.com/azure-search-alternative/
-https://www.expertrec.com/bing-custom-search-alternative/
-https://www.expertrec.com/google-custom-search-alternative/
-https://www.expertrec.com/recommendation-engine/
-https://www.expertrec.com/site-search-engine/
-https://www.expertrec.com/real-estate-search-engine/
-https://www.expertrec.com/google-site-search-alternative/
-
-https://blog.expertrec.com/algolia-alternative/
-https://blog.expertrec.com/expertrec-fast-search-relevant-recommendation/
-https://blog.expertrec.com/google-site-search-replacement-expertrec/
-
-https://blog.expertrec.com/add-google-custom-search-cse-website/
-https://blog.expertrec.com/moving-google-site-search-gss-expertrec-steps/
-https://blog.expertrec.com/site-search-pricing-google-cse-replacement/
-
-https://blog.expertrec.com/add-search-to-website/
-https://blog.expertrec.com/google-site-search-pricing/
-https://blog.expertrec.com/google-site-search-replacement/
-
-https://blog.expertrec.com/crawling-behind-login-authenticated-pages/
-
-https://blog.expertrec.com/google-site-search-vs-expertrec/
-https://blog.expertrec.com/google-site-search/
-https://blog.expertrec.com/google-site-search-discontinued-what-to-do/
-https://blog.expertrec.com/google-custom-search-vs-site-search/
-https://blog.expertrec.com/google-site-search-login/
-https://blog.expertrec.com/google-cse/
-https://blog.expertrec.com/how-to-add-google-search-to-website/
-https://blog.expertrec.com/google-site-search-api/
-https://blog.expertrec.com/google-site-search-alternative/
+* https://www.expertrec.com/api/[api]
+* https://www.expertrec.com/azure-search-alternative/[azuresearchalternative]
+* https://www.expertrec.com/bing-custom-search-alternative/[bingcustomsearchalternative]
+* https://www.expertrec.com/google-custom-search-alternative/[googlecustomsearchalternative]
+* https://www.expertrec.com/recommendation-engine/[recommendationengine]
+* https://www.expertrec.com/site-search-engine/[sitesearchengine]
+* https://www.expertrec.com/real-estate-search-engine/[realestatesearchengine]
+* https://www.expertrec.com/google-site-search-alternative/[googlesitesearchalternative]
+* https://blog.expertrec.com/algolia-alternative/[algoliaalternative]
+* https://blog.expertrec.com/expertrec-fast-search-relevant-recommendation/[expertrecfastsearchrelevantrecommendation]
+* https://blog.expertrec.com/google-site-search-replacement-expertrec/[googlesitesearchreplacementexpertrec]
+* https://blog.expertrec.com/add-google-custom-search-cse-website/[addgooglecustomsearchcsewebsite]
+* https://blog.expertrec.com/moving-google-site-search-gss-expertrec-steps/[movinggooglesitesearchgssexpertrecsteps]
+* https://blog.expertrec.com/site-search-pricing-google-cse-replacement/[sitesearchpricinggooglecsereplacement]
+* https://blog.expertrec.com/add-search-to-website/[addsearchtowebsite]
+* https://blog.expertrec.com/google-site-search-pricing/[googlesitesearchpricing]
+* https://blog.expertrec.com/google-site-search-replacement/[googlesitesearchreplacement]
+* https://blog.expertrec.com/crawling-behind-login-authenticated-pages/[crawlingbehindloginauthenticatedpages]
+* https://blog.expertrec.com/google-site-search-vs-expertrec/[googlesitesearchvsexpertrec]
+* https://blog.expertrec.com/google-site-search/[googlesitesearch]
+* https://blog.expertrec.com/google-site-search-discontinued-what-to-do/[googlesitesearchdiscontinuedwhattodo]
+* https://blog.expertrec.com/google-custom-search-vs-site-search/[googlecustomsearchvssitesearch]
+* https://blog.expertrec.com/google-site-search-login/[googlesitesearchlogin]
+* https://blog.expertrec.com/google-cse/[googlecse]
+* https://blog.expertrec.com/how-to-add-google-search-to-website/[howtoaddgooglesearchtowebsite]
+* https://blog.expertrec.com/google-site-search-api/[googlesitesearchapi]
+* https://blog.expertrec.com/google-site-search-alternative/[googlesitesearchalternative]
+* https://blog.expertrec.com/magento-url-redirect/[magentourlredirect]
+* https://blog.expertrec.com/magento-search-extension/[magentosearchextension]
+* https://blog.expertrec.com/magento-search-not-working/[magentosearchnotworking]
+* https://blog.expertrec.com/merge-javascript-files-magento/[mergejavascriptfilesmagento]
+* https://blog.expertrec.com/content-based-filtering-recommendation/[contentbasedfilteringrecommendation]
+* https://blog.expertrec.com/improve-magento-speed/[improvemagentospeed]
+* https://blog.expertrec.com/track-magento-search-queries-using-google-analytics/[trackmagentosearchqueriesusinggoogleanalytics]
+* https://blog.expertrec.com/add-google-analytics-magento-store-ecommerce-tracking/[addgoogleanalyticsmagentostoreecommercetracking]
+* https://blog.expertrec.com/add-synonyms-magento/[addsynonymsmagento]
+* https://blog.expertrec.com/magento-search-not-returning-results/[magentosearchnotreturningresults]
+* https://blog.expertrec.com/product-recommendation-engines-how-do-they-work/[productrecommendationengineshowdotheywork]
+* https://blog.expertrec.com/improve-magento-search/[improvemagentosearch]
+* https://www.expertrec.com/magento-search/[magentosearch]
+* https://blog.expertrec.com/magento-search-settings/[magentosearchsettings]
