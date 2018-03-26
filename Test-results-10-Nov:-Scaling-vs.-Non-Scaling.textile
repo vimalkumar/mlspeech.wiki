@@ -1,26 +1,33 @@
+https://www.expertrec.com/
+https://www.expertrec.com/api/
+https://www.expertrec.com/azure-search-alternative/
+https://www.expertrec.com/bing-custom-search-alternative/
+https://www.expertrec.com/google-custom-search-alternative/
+https://www.expertrec.com/recommendation-engine/
+https://www.expertrec.com/site-search-engine/
+https://www.expertrec.com/real-estate-search-engine/
+https://www.expertrec.com/google-site-search-alternative/
 
-*Test Data*
-* vimal: a, e, i, o, u
-* srinath: a,i, o,u
-* melchi: a
+https://blog.expertrec.com/algolia-alternative/
+https://blog.expertrec.com/expertrec-fast-search-relevant-recommendation/
+https://blog.expertrec.com/google-site-search-replacement-expertrec/
 
-# Energy in each sample normalized
-# Waves files are cleaned
+https://blog.expertrec.com/add-google-custom-search-cse-website/
+https://blog.expertrec.com/moving-google-site-search-gss-expertrec-steps/
+https://blog.expertrec.com/site-search-pricing-google-cse-replacement/
 
-*With Scaling*
+https://blog.expertrec.com/add-search-to-website/
+https://blog.expertrec.com/google-site-search-pricing/
+https://blog.expertrec.com/google-site-search-replacement/
 
-|_. Training data |_. Test data | _. Accuracy|
-|vimal srinath|melchi|Accuracy = 23.7136% (106/447) (classification)|
-|vimal melchi|srinath|Accuracy = 83.7954% (1753/2092) (classification)|
-|srinath melchi|vimal|Accuracy = 94.6889% (2496/2636) (classification)|
-|vimal|srinath|Accuracy = 83.7954% (1753/2092) (classification)|
-|srinath|vimal|Accuracy = 94.6889% (2496/2636) (classification)|
+https://blog.expertrec.com/crawling-behind-login-authenticated-pages/
 
-*Without scaling*
-
-|_. Training data |_. Test data | _. Accuracy|
-|vimal srinath|melchi|Accuracy = 31.9911% (143/447) (classification)|
-|vimal melchi|srinath|Accuracy = 98.5182% (2061/2092) (classification)|
-|srinath melchi|vimal|Accuracy = 98.1791% (2588/2636) (classification)|
-|vimal|srinath|Accuracy = 98.5182% (2061/2092) (classification)|
-|srinath|vimal|Accuracy = 98.1791% (2588/2636) (classification)|
+https://blog.expertrec.com/google-site-search-vs-expertrec/
+https://blog.expertrec.com/google-site-search/
+https://blog.expertrec.com/google-site-search-discontinued-what-to-do/
+https://blog.expertrec.com/google-custom-search-vs-site-search/
+https://blog.expertrec.com/google-site-search-login/
+https://blog.expertrec.com/google-cse/
+https://blog.expertrec.com/how-to-add-google-search-to-website/
+https://blog.expertrec.com/google-site-search-api/
+https://blog.expertrec.com/google-site-search-alternative/
